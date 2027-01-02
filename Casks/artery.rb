@@ -1,6 +1,6 @@
 cask "artery" do
-  version "0.2.0"
-  sha256 "1fd496bbae3897347bd2adaf161f6c39f87b11e8dce1eab851a01c81b81fe391"
+  version "0.3.0"
+  sha256 "5f36757cb16d7d15f99d7165c250a62bdcce681dac8bc5236b5733e9c0c9b3a6"
 
   url "https://github.com/DuoSRX/artery/releases/download/v#{version}/Artery-macOS-arm64.dmg"
   name "Artery"
